@@ -1,12 +1,15 @@
 import {readUnlocodesCsv} from "./util/readUnlocodesCsv.js";
 import fs from "node:fs";
 import {writeCsv} from "./util/csv.js";
-import {runWikidataQuery} from "./util/wikidata.js";
+import {runQleverQuery} from "./util/wikidata.js";
 
 async function generateAliases() {
     const csvDatabase = await readUnlocodesCsv()
     const sparqlQuery = `
-  SELECT ?unlocode ?spelling
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+SELECT ?unlocode ?spelling
 WHERE {
   ?place wdt:P1937 ?unlocode.
 
@@ -19,7 +22,7 @@ WHERE {
   }
 }
 `;
-    const queried = await runWikidataQuery(sparqlQuery);
+    const queried = await runQleverQuery(sparqlQuery);
     const dataSorted = queried.sort(function (a, b) {
         return a.unlocode.value.localeCompare(b.unlocode.value) || a.spelling.value.localeCompare(b.spelling.value)
     })
