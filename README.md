@@ -54,13 +54,13 @@ Their main product is essentially track and trace for shipping containers, but t
 # License
 
 ### UN/LOCODE data
-All unlocode data is licensed under the [ODC Public Domain Dedication and Licence (PDDL)](http://opendatacommons.org/licenses/pddl/1-0/).
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), by UNECE (https://unlocode.unece.org). Modified by [datasets/un-locode](https://github.com/datasets/un-locode) and in this repo.
 
 ### Nominatim data
-ODbL 1.0. http://osm.org/copyright
+[ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), © OpenStreetMap contributors. http://osm.org/copyright. code-list-improved.csv contains coordinates from it, so that file is shared under ODbL 1.0.
 
 ### Wikidata
-CC-0 (No rights reserved)
+[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
 
 ### All other contents in this repo
-[ODC Public Domain Dedication and Licence (PDDL)](http://opendatacommons.org/licenses/pddl/1-0/)
+[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). No attribution to this repo is needed.
